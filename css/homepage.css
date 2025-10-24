@@ -1,0 +1,55 @@
+
+  
+/* Global styling */
+body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Hero section */
+  .hero {
+    min-height: 100vh;
+    background: 
+      linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),  /* overlay */
+      url('../images/homepage.jpg') center/cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+  }
+  
+  
+  /* Animation for hero text */
+  .animate-text {
+    animation: fadeInUp 1.5s ease;
+  }
+  
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Cards hover effect */
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* CTA section */
+  .cta {
+    background: linear-gradient(135deg, #0b5ed7, #6610f2);
+  }
+  
+  /* Footer */
+  footer {
+    font-size: 0.9rem;
+  }
+  

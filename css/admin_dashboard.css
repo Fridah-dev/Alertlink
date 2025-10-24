@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    background-color: #f8f9fa;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .sidebar {
+    width: 230px;
+    background: linear-gradient(180deg, #343a40, #212529);
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+  }
+  
+  .logo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+  }
+  
+  .nav-link {
+    color: #fff;
+    margin: 10px 0;
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .nav-link:hover, .nav-link.active {
+    background: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    padding-left: 10px;
+  }
+  
+  .main-content {
+    margin-left: 250px;
+    padding: 20px;
+    width: 100%;
+  }
+  
+  .stat-card {
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.2s;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px);
+  }
+  

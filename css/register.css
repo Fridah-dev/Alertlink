@@ -1,0 +1,35 @@
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('../images/homepage.jpg'); /* path to your image */
+    background-size: cover;     /* cover entire screen */
+    background-position: center; /* center the image */
+    background-repeat: no-repeat; /* don’t repeat */
+    background-attachment: fixed; /* optional: fixed while scrolling */
+}
+
+/* Optional: make form container semi-transparent */
+.register-form {
+    background-color: rgba(255, 255, 255, 0.9); /* white with transparency */
+    padding: 2rem;
+    border-radius: 1rem;
+    max-width: 400px;
+    margin: 5% auto;
+}
+  
+  .card {
+    border: none;
+    background: #fff;
+  }
+  
+  .btn-primary {
+    background: #007bff;
+    border: none;
+  }
+  
+  .btn-primary:hover {
+    background: #0056b3;
+  }
+  
